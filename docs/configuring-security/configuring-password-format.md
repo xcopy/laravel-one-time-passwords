@@ -22,12 +22,11 @@ namespace App\Support;
 
 use Spatie\OneTimePasswords\Support\PasswordGenerators\OneTimePasswordGenerator;
 
-
-class AlphanumericPasswordGenerator implements OneTimePasswordGenerator
+class AlphanumericPasswordGenerator extends OneTimePasswordGenerator
 {
     public function generate(): string
     {
-        return fake()->text($this->numberOfCharacters)
+        return fake()->text($this->numberOfCharacters);
     }
 }
 ```
