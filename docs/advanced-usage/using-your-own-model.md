@@ -29,9 +29,8 @@ Next, you need to update the `config/one-time-passwords.php` configuration file 
 
 return [
     // ...
-    'models' => [
-        // The model used to store one-time passwords
-        'model' => App\Models\CustomOneTimePassword::class,
-    ],
+
+    // The model used to store one-time passwords
+    'model' => App\Models\CustomOneTimePassword::class,
 ];
 ```
